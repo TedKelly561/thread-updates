@@ -4,6 +4,8 @@ When a job moves, a short, correct update is posted as a reply on the thread the
 
 **Try it:** https://tedkelly.dev/projects/thread-updates/
 
+**Want it running in your business?** The [M3 n8n template pack ($49)](https://tedkelly.gumroad.com/l/bxnsxq) is the ready-to-run version: every setting in one Config node, alerts by email, a step-by-step setup guide for n8n Cloud or self-hosted, the Google Sheet layout, sample data, a shadow-mode test checklist and 30 days of email help. All four packs are [$149 as a bundle](https://tedkelly.gumroad.com/l/gggkd). The code here stays free under the MIT license.
+
 ![Demo: the before and after of one job's email thread, then a status change posting into the thread, then a claim with no matching thread going to a person](docs/demo.gif)
 
 ## The problem
